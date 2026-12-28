@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "example_agent_output.schema.json",
+  "title": "Example agent output contract",
+  "description": "Adapt this shared pattern for each agent. Add agent-specific fields under 'payload'.",
+  "type": "object",
+  "required": ["agent", "recommendation", "evidence", "confidence_score", "citations", "flags"],
+  "properties": {
+    "agent": {
+      "type": "string",
+      "description": "Name of the agent that produced this output."
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "A specific, actionable result, not a generic observation."
+    },
+    "evidence": {
+      "type": "array",
+      "description": "Data points from the input or retrieved context that support the recommendation.",
+      "items": { "type": "string" }
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "citations": {
+      "type": "array",
+      "description": "IDs of the knowledge-base chunks or data rows used.",
+      "items": { "type": "string" }
+    },
+    "cost_of_insight": {
+      "type": "object",
+      "description": "Required for EM Project 2.",
+      "properties": {
+        "model": { "type": "string" },
+        "tokens": { "type": "integer", "minimum": 0 },
+        "usd_estimate": { "type": "number", "minimum": 0 }
+      }
+    },
+    "alternative": {
+      "type": "string",
+      "description": "A cheaper, faster or more conservative option, with its trade-off. Required for EM Project 2."
+    },
+    "flags": {
+      "type": "array",
+      "description": "Ambiguities, missing information or assumptions, raised instead of guessed.",
+      "items": { "type": "string" }
+    },
+    "payload": {
+      "type": "object",
+      "description": "Agent-specific fields, e.g., phases, milestones, lead_tier, themes."
+    }
+  },
+  "additionalProperties": false
+}

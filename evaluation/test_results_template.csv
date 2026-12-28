@@ -1,0 +1,2 @@
+test_id,input,capability,expected_must_contain,actual_output_summary,keywords_present,keywords_missing,hallucination,result,trace_link,notes
+T1,"[paste the test input]","[e.g., Lead Qualification]","[from the problem statement]","[short summary or link to full output]","[list]","[list or none]","[No / Yes: what was invented]","[Pass / Fail]","[trace URL or screenshot path]",""

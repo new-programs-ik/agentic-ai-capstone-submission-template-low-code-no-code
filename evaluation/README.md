@@ -1,0 +1,12 @@
+# evaluation/
+
+**Both tracks: required.** Keep the raw test inputs and results here. Summarize them in `docs/EVALUATION.md`.
+
+| File | What it holds |
+|---|---|
+| [`test_results_template.csv`](test_results_template.csv) | One row per test input. Copy it to `test_results.csv` and fill it in. |
+| `eval_dataset.*` | **EM track:** your eval scenarios with expected outputs (15–20+ for Projects 2 and 3). |
+| `judge_prompt.md` | **If you use LLM-as-judge:** the rubric prompt given to the judge model. |
+| `results_before.csv` / `results_after.csv` | Scores before and after your improvements. |
+
+**PM/TPM track:** include every input from your problem statement's baseline test dataset (CalendarMate 12, SalesGenie 11, PRD Genie 12, Mira 12).
