@@ -1,7 +1,7 @@
 <!--
   EVALUATION
-  PM/TPM track: complete Part A (baseline test dataset results). Part B is optional.
-  EM track: complete Part B (evaluation report). Part A is optional.
+  No-Code program: complete Part A (baseline test dataset results). Part B is optional.
+  Low-Code program: complete Part B (evaluation report). Part A is optional.
   Delete the part you don't use, and delete these comments before submitting.
 -->
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Part A: Baseline Test Dataset Results (PM/TPM track)
+## Part A: Baseline Test Dataset Results (No-Code program)
 
 <!-- Run EVERY input from your problem statement's baseline test dataset
      (CalendarMate 12, SalesGenie 11, PRD Genie 12, Mira 12).
@@ -60,7 +60,7 @@
 
 ---
 
-## Part B: Evaluation Report (EM track)
+## Part B: Evaluation Report (Low-Code program)
 
 ### B.1 Evaluation Dataset
 
@@ -84,7 +84,7 @@ Dataset files: [`evaluation/`](../evaluation/)
 
 ### B.3 Rubric Dimensions and Quality Badges
 
-<!-- EM Project 1 requires Green / Amber / Red badges. Other projects can use them too. -->
+<!-- Low-Code Project 1 requires Green / Amber / Red badges. Other projects can use them too. -->
 
 | Dimension | Definition | Threshold |
 |---|---|---|

@@ -9,8 +9,8 @@
   The diagram can be Mermaid (renders on GitHub), Excalidraw, draw.io, Miro,
   PowerPoint, or a clear photo of a hand drawing. Save images in docs/images/.
 
-  Sections 5 (output contracts) and 6 (RAG) are required for the EM track.
-  PM/TPM learners fill them in only if they used structured outputs or RAG.
+  Sections 5 (output contracts) and 6 (RAG) are required for the Low-Code program.
+  No-Code learners fill them in only if they used structured outputs or RAG.
 
   Replace every [placeholder] and delete these comments before submitting.
 -->
@@ -160,7 +160,7 @@ sequenceDiagram
 
 ## 5. Output Contracts
 
-<!-- EM track: required. PM/TPM track: optional.
+<!-- Low-Code program: required. No-Code program: optional.
      Define what each agent returns so the next agent can validate it.
      Put the full JSON Schemas in schemas/ and summarize them here. -->
 
@@ -174,7 +174,7 @@ sequenceDiagram
 
 ## 6. Knowledge Base & Retrieval (RAG)
 
-<!-- EM track: required. PM/TPM track: fill in only if you used RAG. -->
+<!-- Low-Code program: required. No-Code program: fill in only if you used RAG. -->
 
 | Source | Type | Count | Chunking | Metadata |
 |---|---|---|---|---|

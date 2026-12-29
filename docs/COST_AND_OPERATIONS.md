@@ -1,7 +1,7 @@
 <!--
   COST ANALYSIS & OPERATIONS
-  PM/TPM track: sections 1 and 2 are required (cost per user per day, 3+ production metrics).
-  EM track: sections 2, 3 and 4 are required. Section 1 is required for EM Project 2
+  No-Code program: sections 1 and 2 are required (cost per user per day, 3+ production metrics).
+  Low-Code program: sections 2, 3 and 4 are required. Section 1 is required for Low-Code Project 2
   (cost and latency per agent, model routing, 2+ optimization levers).
   Delete these comments before submitting.
 -->
@@ -33,14 +33,14 @@
 | Hosting | [ ] |
 | **Estimated monthly cost per user** | **[e.g., ~$0.20]** |
 
-### 1.3 Model Routing (EM Project 2 required, optional for others)
+### 1.3 Model Routing (Low-Code Project 2 required, optional for others)
 
 | Task type | Model | Why |
 |---|---|---|
 | [Simple: classification, extraction] | [small model] | [ ] |
 | [Complex: reasoning, judging] | [larger model] | [ ] |
 
-### 1.4 Optimizations (EM Project 2: at least 2, with before/after)
+### 1.4 Optimizations (Low-Code Project 2: at least 2, with before/after)
 
 | Lever | Before | After | Change |
 |---|---|---|---|

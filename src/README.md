@@ -1,6 +1,6 @@
 # src/
 
-**Code track (Python): required.** Low-code track: delete this folder, or keep it only for helper scripts (e.g., a Streamlit page in front of your workflow).
+**Python build: required.** Workflow build (n8n / Langflow): delete this folder, or keep it only for helper scripts (e.g., a Streamlit page in front of your workflow).
 
 Suggested layout. Rename folders to match your design:
 

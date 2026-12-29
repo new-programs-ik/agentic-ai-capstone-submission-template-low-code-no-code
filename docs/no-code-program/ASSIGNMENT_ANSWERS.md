@@ -1,6 +1,6 @@
 <!--
-  PM/TPM TRACK: ASSIGNMENT ANSWERS (Q1–Q4)
-  Each PM/TPM capstone has four questions. The numbering differs by project,
+  NO-CODE PROGRAM: ASSIGNMENT ANSWERS (Q1–Q4)
+  Each No-Code capstone has four questions. The numbering differs by project,
   so find your project in the table below and answer the matching sections.
   Delete the sections you don't need and these comments before submitting.
 -->

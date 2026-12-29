@@ -1,4 +1,4 @@
-# Code track only. Low-code track: delete this file.
+# Python build only. Workflow build (n8n / Langflow): delete this file.
 # List every dependency with a minimum version. Generate from your working
 # environment with: pip freeze > requirements.txt, then remove unused packages.
 

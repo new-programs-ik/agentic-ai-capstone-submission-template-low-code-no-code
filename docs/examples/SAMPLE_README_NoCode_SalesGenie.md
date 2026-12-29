@@ -1,4 +1,4 @@
-> **📘 Illustrative example (PM/TPM track, low-code).** This sample shows the expected level of detail for a completed README. The names, links and numbers are made up. Write your own README about your own project, and don't copy this content.
+> **📘 Illustrative example (No-Code program, built in n8n).** This sample shows the expected level of detail for a completed README. The names, links and numbers are made up. Write your own README about your own project, and don't copy this content.
 
 ---
 
@@ -8,7 +8,7 @@
 
 | Item | Details |
 |---|---|
-| **Track** | PM/TPM |
+| **Program** | No-Code |
 | **Capstone project** | SalesGenie |
 | **Learner** | Jane Doe · Cohort 4 |
 | **Build approach** | n8n |
@@ -98,7 +98,7 @@ flowchart LR
 
 ## 6. Setup Instructions
 
-### 6A. Low-code track (n8n)
+### 6A. Workflow build (n8n)
 
 1. Clone this repository.
 2. In n8n, choose **Workflows → Import from File** and import both files in `workflows/`.
@@ -181,6 +181,6 @@ flowchart LR
 | Architecture & agent documentation | `docs/ARCHITECTURE.md` |
 | Baseline test results | `docs/EVALUATION.md` |
 | Cost analysis & metrics | `docs/COST_AND_OPERATIONS.md` |
-| Assignment answers (Q1–Q4) | `docs/pm-track/ASSIGNMENT_ANSWERS.md` |
+| Assignment answers (Q1–Q4) | `docs/no-code-program/ASSIGNMENT_ANSWERS.md` |
 | Slide deck | `presentation/SalesGenie_Deck.pdf` |
 | Demo video | https://youtu.be/example *(example)* |

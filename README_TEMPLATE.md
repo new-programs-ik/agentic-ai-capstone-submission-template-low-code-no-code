@@ -1,12 +1,12 @@
 <!--
   CAPSTONE README TEMPLATE (Deliverables 03 and 05)
   Applied Agentic AI, ASU x Thunderbird School of Global Management
-  PM/TPM track and EM track
+  No-Code program and Low-Code program
 
   How to use this file:
   1. Replace README.md with this file:  mv README_TEMPLATE.md README.md
   2. Replace every [placeholder] in square brackets with your own content.
-  3. Sections marked "PM/TPM track" or "EM track" apply to that track only.
+  3. Sections marked "No-Code program" or "Low-Code program" apply to that program only.
      Delete the ones that don't apply to you.
   4. Delete these guidance comments before you submit.
   5. Keep every section heading. Evaluators use them to find each
@@ -21,7 +21,7 @@
 
 | Item | Details |
 |---|---|
-| **Track** | [PM/TPM / EM] |
+| **Program** | [No-Code / Low-Code] |
 | **Capstone project** | [e.g., SalesGenie / Multi-Agent BRD-to-Engineering System / BYOP: name] |
 | **Learner** | [Your full name] · [Cohort] |
 | **Build approach** | [n8n / Langflow / Python (LangGraph, LangChain, CrewAI…)] |
@@ -41,8 +41,8 @@
 
 ### Capabilities
 
-<!-- PM/TPM track: list your 3 core capabilities and at least 1 extended capability.
-     EM track: list the main flows your agents deliver. -->
+<!-- No-Code program: list your 3 core capabilities and at least 1 extended capability.
+     Low-Code program: list the main flows your agents deliver. -->
 
 | Capability | Type | Status |
 |---|---|---|
@@ -125,7 +125,7 @@ Full details: **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**
 ```
 .
 ├── workflows/          # [e.g., salesgenie_main.json – n8n export]
-├── src/                # [Code track only]
+├── src/                # [Python build only]
 ├── prompts/            # [One .md file per agent]
 ├── schemas/            # [JSON output contracts]
 ├── knowledge_base/     # [RAG source documents]
@@ -144,7 +144,7 @@ Full details: **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**
 <!-- A reviewer should be able to rebuild your system by following ONLY this
      section. Keep the option you used (6A or 6B) and delete the other. -->
 
-### 6A. Low-code track (n8n / Langflow)
+### 6A. Workflow build (n8n / Langflow)
 
 **Prerequisites**
 - [n8n Cloud account / self-hosted n8n version x.y] or [Langflow version x.y]
@@ -166,7 +166,7 @@ Full details: **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**
 6. Connect observability: [e.g., set `LANGFUSE_*` variables in Langflow / enable n8n's Langfuse integration].
 7. Activate the workflow and open [chat URL / form URL / Playground].
 
-### 6B. Code track (Python)
+### 6B. Python build
 
 **Prerequisites:** Python [3.11 / 3.12], API keys for [list services].
 
@@ -235,10 +235,10 @@ python -m src.rag.ingest         # build the knowledge base (if used)
 
 | Metric | Result |
 |---|---|
-| [PM/TPM: Baseline test inputs passed] | [e.g., 11 / 12] |
-| [EM: Evaluation methods used] | [e.g., Rule-based + LLM-as-judge] |
+| [No-Code: Baseline test inputs passed] | [e.g., 11 / 12] |
+| [Low-Code: Evaluation methods used] | [e.g., Rule-based + LLM-as-judge] |
 | [Hallucinations found → fixed] | [e.g., 3 → 0 after prompt guardrails] |
-| [EM: Quality badges] | [e.g., 4 Green · 1 Amber · 0 Red] |
+| [Low-Code: Quality badges] | [e.g., 4 Green · 1 Amber · 0 Red] |
 | [Before → after improvement] | [e.g., Groundedness 62% → 84%] |
 
 Full results: [docs/EVALUATION.md](docs/EVALUATION.md)
@@ -279,16 +279,16 @@ Full details: [docs/COST_AND_OPERATIONS.md](docs/COST_AND_OPERATIONS.md)
 
 ## 13. Submission Documents
 
-<!-- Link everything evaluators need. Delete the rows for the other track. -->
+<!-- Link everything evaluators need. Delete the rows for the other program. -->
 
 | Document | Link |
 |---|---|
 | Architecture & agent documentation | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | Evaluation results / report | [docs/EVALUATION.md](docs/EVALUATION.md) |
 | Cost analysis & operations plan | [docs/COST_AND_OPERATIONS.md](docs/COST_AND_OPERATIONS.md) |
-| **PM/TPM track:** Assignment answers (Q1–Q4) | [docs/pm-track/ASSIGNMENT_ANSWERS.md](docs/pm-track/ASSIGNMENT_ANSWERS.md) |
-| **PM/TPM track:** Slide deck | [presentation/your-deck.pdf] |
-| **EM track:** PRFAQ (optional) | [docs/em-track/PRFAQ.md](docs/em-track/PRFAQ.md) |
+| **No-Code program:** Assignment answers (Q1–Q4) | [docs/no-code-program/ASSIGNMENT_ANSWERS.md](docs/no-code-program/ASSIGNMENT_ANSWERS.md) |
+| **No-Code program:** Slide deck | [presentation/your-deck.pdf] |
+| **Low-Code program:** PRFAQ (optional) | [docs/low-code-program/PRFAQ.md](docs/low-code-program/PRFAQ.md) |
 | Demo video | [link] |
 
 ---

@@ -31,7 +31,7 @@
     },
     "cost_of_insight": {
       "type": "object",
-      "description": "Required for EM Project 2.",
+      "description": "Required for Low-Code Project 2.",
       "properties": {
         "model": { "type": "string" },
         "tokens": { "type": "integer", "minimum": 0 },
@@ -40,7 +40,7 @@
     },
     "alternative": {
       "type": "string",
-      "description": "A cheaper, faster or more conservative option, with its trade-off. Required for EM Project 2."
+      "description": "A cheaper, faster or more conservative option, with its trade-off. Required for Low-Code Project 2."
     },
     "flags": {
       "type": "array",

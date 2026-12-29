@@ -1,4 +1,4 @@
-> **📘 Illustrative example (EM track, code).** This sample shows the expected level of detail for a completed README. The names, links and numbers are made up. Write your own README about your own project, and don't copy this content.
+> **📘 Illustrative example (Low-Code program, built in Python).** This sample shows the expected level of detail for a completed README. The names, links and numbers are made up. Write your own README about your own project, and don't copy this content.
 
 ---
 
@@ -8,14 +8,14 @@
 
 | Item | Details |
 |---|---|
-| **Track** | EM |
+| **Program** | Low-Code |
 | **Capstone project** | Capstone 1: Multi-Agent BRD-to-Engineering System |
 | **Learner** | Alex Kim · Cohort 4 |
 | **Build approach** | Python (LangGraph) + Streamlit |
 | **Live application** | https://huggingface.co/spaces/alexkim/brd2eng *(example)* |
 | **Demo video** | https://youtu.be/example *(example)* |
 | **Architecture docs** | `docs/ARCHITECTURE.md` |
-| **Slide deck / PRFAQ** | `docs/em-track/PRFAQ.md` |
+| **Slide deck / PRFAQ** | `docs/low-code-program/PRFAQ.md` |
 
 ---
 
@@ -53,7 +53,7 @@ An engineering manager uploads a BRD. An Orchestrator parses it and sends sectio
 
 ```mermaid
 flowchart LR
-    U[EM uploads BRD] --> V[Input validation]
+    U[Engineering manager uploads BRD] --> V[Input validation]
     V --> O{Orchestrator}
     O --> P1[Plan Generator]
     O --> P2[Schedule Estimator]
@@ -63,7 +63,7 @@ flowchart LR
     P1 & P2 & D1 & D2 & D3 <-->|retrieve| KB[(Chroma knowledge base)]
     P1 & P2 & D1 & D2 & D3 --> C{Critic}
     C -->|below threshold, max 2| O
-    C -->|badge| H[EM approval] --> X[Export: Markdown / Jira CSV]
+    C -->|badge| H[Manager approval] --> X[Export: Markdown / Jira CSV]
 ```
 
 **Orchestration pattern:** Hub-and-spoke, because one BRD needs several independent specialists whose outputs must be gathered and cross-checked in one place.
@@ -108,7 +108,7 @@ flowchart LR
 
 ## 6. Setup Instructions
 
-### 6B. Code track (Python)
+### 6B. Python build
 
 ```bash
 git clone https://github.com/alexkim/brd2eng.git
@@ -202,5 +202,5 @@ streamlit run src/ui/app.py
 | Architecture, contracts, RAG, guardrails, decisions | `docs/ARCHITECTURE.md` |
 | Evaluation report | `docs/EVALUATION.md` |
 | Operationalization plan | `docs/COST_AND_OPERATIONS.md` |
-| PRFAQ | `docs/em-track/PRFAQ.md` |
+| PRFAQ | `docs/low-code-program/PRFAQ.md` |
 | Demo video | https://youtu.be/example *(example)* |

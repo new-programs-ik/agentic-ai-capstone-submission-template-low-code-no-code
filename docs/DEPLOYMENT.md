@@ -27,20 +27,20 @@
 
 ## Guidance: Making Your App Accessible (delete before submitting)
 
-### Low-code track
+### Workflow build (n8n / Langflow)
 
 | Platform | How to give evaluators access |
 |---|---|
 | **n8n** | Use a **Chat Trigger** with public chat turned on, or a **Form Trigger**, so the workflow gets a public URL. The workflow must be **active**, and n8n must run somewhere reachable (n8n Cloud or a hosted server). A tunnel from your laptop stops working when your laptop sleeps. |
-| **Langflow** | Use the **shareable Playground** on a hosted Langflow instance, or call the flow's API from a small UI (see the code track). |
+| **Langflow** | Use the **shareable Playground** on a hosted Langflow instance, or call the flow's API from a small UI (see the Python build section). |
 | **Either** | Put a simple Streamlit or Gradio page in front of your workflow's webhook and host it on Hugging Face Spaces or Streamlit Community Cloud. |
 
-### Code track
+### Python build
 
 | Platform | Good for | Notes |
 |---|---|---|
 | **Hugging Face Spaces** | Streamlit or Gradio apps and dashboards | Add API keys under *Settings → Variables and secrets*. |
-| **Streamlit Community Cloud** | Streamlit apps and dashboards (e.g., EM Project 2) | Connects to your GitHub repo. Add keys under *App settings → Secrets*. |
+| **Streamlit Community Cloud** | Streamlit apps and dashboards (e.g., Low-Code Project 2) | Connects to your GitHub repo. Add keys under *App settings → Secrets*. |
 | **Render / Railway / Cloud Run** | Any containerized app | Free tiers may sleep when idle, so the first load can be slow. |
 
 ### If your project uses live accounts (Gmail, Google Calendar, Trello, Jira…)

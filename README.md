@@ -1,8 +1,8 @@
-# Agentic AI Capstone: PM/TPM & EM Submission Template
+# Agentic AI Capstone: No-Code & Low-Code Submission Template
 
 **Applied Agentic AI · Arizona State University (ASU) × Thunderbird School of Global Management**
 
-This repository is the starting point for your capstone submission in the **PM/TPM track** or the **Engineering Manager (EM) track**. It works whether you build in **n8n**, **Langflow** or **Python**, and it covers all **5 required deliverables**. Fill it in with your own project, then submit your repository link.
+This repository is the starting point for your capstone submission in the **No-Code program** or the **Low-Code program**. It works whether you build in **n8n**, **Langflow** or **Python**, and it covers all **5 required deliverables**. Fill it in with your own project, then submit your repository link.
 
 ---
 
@@ -24,26 +24,26 @@ This repository is the starting point for your capstone submission in the **PM/T
 
 ---
 
-## Find Your Track and Project
+## Find Your Program and Project
 
-| Track | Capstone projects |
+| Program | Capstone projects |
 |---|---|
-| **PM/TPM** | CalendarMate · SalesGenie · PRD Genie · Mira |
-| **EM** | 1. Multi-Agent BRD-to-Engineering System · 2. AI-Powered Hiring Intelligence System · 3. Multi-Agent Team Sentiment & Growth Feedback System · Bring Your Own Project (BYOP) |
+| **No-Code** | CalendarMate · SalesGenie · PRD Genie · Mira |
+| **Low-Code** | 1. Multi-Agent BRD-to-Engineering System · 2. AI-Powered Hiring Intelligence System · 3. Multi-Agent Team Sentiment & Growth Feedback System · Bring Your Own Project (BYOP) |
 
 ### Which files you need
 
 Every learner fills in the files marked **Required**. Your project's problem statement and rubric decide the rest.
 
-| File or folder | PM/TPM track | EM track |
+| File or folder | No-Code program | Low-Code program |
 |---|---|---|
 | `README_TEMPLATE.md` → `README.md` | Required | Required |
 | `docs/ARCHITECTURE.md` | Required | Required |
 | `docs/DEPLOYMENT.md` | Required | Required |
 | `docs/EVALUATION.md` | Required: baseline test dataset results | Required: evaluation report |
 | `docs/COST_AND_OPERATIONS.md` | Required: cost per user per day, 3+ production metrics | Required: operationalization plan (plus cost tracking for Project 2) |
-| `docs/pm-track/ASSIGNMENT_ANSWERS.md` | Required: Q1–Q4 written answers | Not used |
-| `docs/em-track/PRFAQ.md` | Not used | Optional |
+| `docs/no-code-program/ASSIGNMENT_ANSWERS.md` | Required: Q1–Q4 written answers | Not used |
+| `docs/low-code-program/PRFAQ.md` | Not used | Optional |
 | `workflows/` | Required if you build in n8n or Langflow | Required if you build in n8n or Langflow |
 | `src/` | Required if you build in Python | Required if you build in Python |
 | `prompts/` | Required: one system prompt per agent | Required: one system prompt per agent |
@@ -66,13 +66,13 @@ Every learner fills in the files marked **Required**. Your project's problem sta
    ```bash
    mv README_TEMPLATE.md README.md
    ```
-5. **Document your system.** Fill in `docs/ARCHITECTURE.md`, `docs/EVALUATION.md` and `docs/COST_AND_OPERATIONS.md`. PM/TPM learners also complete `docs/pm-track/ASSIGNMENT_ANSWERS.md`.
+5. **Document your system.** Fill in `docs/ARCHITECTURE.md`, `docs/EVALUATION.md` and `docs/COST_AND_OPERATIONS.md`. No-Code learners also complete `docs/no-code-program/ASSIGNMENT_ANSWERS.md`.
 6. **Deploy.** Follow `docs/DEPLOYMENT.md` and add the live URL to the top of your README.
 7. **Keep secrets out.** Copy `.env.example` to `.env` for local use and never commit it. Check exported workflow JSON for pasted API keys before you commit.
 8. **Check everything.** Go through [`SUBMISSION_CHECKLIST.md`](SUBMISSION_CHECKLIST.md), delete the template's guidance comments and the `docs/examples/` folder, then submit your repository link.
 
 > 💡 **See what a finished README looks like:**
-> [PM/TPM example (SalesGenie, n8n)](docs/examples/SAMPLE_README_PM_SalesGenie.md) · [EM example (BRD-to-Engineering, Python)](docs/examples/SAMPLE_README_EM_BRD_to_Engineering.md)
+> [No-Code example (SalesGenie, n8n)](docs/examples/SAMPLE_README_NoCode_SalesGenie.md) · [Low-Code example (BRD-to-Engineering, Python)](docs/examples/SAMPLE_README_LowCode_BRD_to_Engineering.md)
 
 ---
 
@@ -84,7 +84,7 @@ Every learner fills in the files marked **Required**. Your project's problem sta
 ├── README_TEMPLATE.md              # Deliverables 03 + 05: your project README
 ├── SUBMISSION_CHECKLIST.md         # Tick every item before submitting
 ├── workflows/                      # n8n / Langflow workflow exports (.json)
-├── src/                            # Python code (code track only)
+├── src/                            # Python code (Python build only)
 ├── prompts/                        # One system prompt per agent
 ├── schemas/                        # JSON output contracts between agents
 ├── knowledge_base/                 # Documents your RAG pipeline retrieves from
@@ -96,13 +96,13 @@ Every learner fills in the files marked **Required**. Your project's problem sta
 │   ├── DEPLOYMENT.md               # Deliverable 02
 │   ├── EVALUATION.md               # Test results / evaluation report
 │   ├── COST_AND_OPERATIONS.md      # Cost analysis, metrics, monitoring
-│   ├── pm-track/ASSIGNMENT_ANSWERS.md
-│   ├── em-track/PRFAQ.md
+│   ├── no-code-program/ASSIGNMENT_ANSWERS.md
+│   ├── low-code-program/PRFAQ.md
 │   ├── images/                     # Diagrams, screenshots, trace captures
 │   └── examples/                   # Filled-in sample READMEs (delete before submitting)
 ├── .env.example                    # Every environment variable, placeholder values only
 ├── .gitignore                      # Keeps .env, keys and local data out of git
-└── requirements.txt                # Code track only
+└── requirements.txt                # Python build only
 ```
 
 Each folder has a short `README.md` that explains what belongs there.

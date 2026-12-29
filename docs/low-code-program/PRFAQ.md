@@ -1,5 +1,5 @@
 <!--
-  EM TRACK: PRFAQ (optional)
+  LOW-CODE PROGRAM: PRFAQ (optional)
   A press release written as if the product has launched, followed by FAQs.
   Use it to frame the business case for your capstone. Delete if you don't use it.
 -->

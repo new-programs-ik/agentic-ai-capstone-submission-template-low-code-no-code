@@ -1,6 +1,6 @@
 # workflows/
 
-**Low-code track (n8n or Langflow): required.** Code track: delete this folder.
+**Workflow build (n8n or Langflow): required.** Python build: delete this folder.
 
 Export every workflow your system uses and save it here as JSON, including sub-workflows.
 
