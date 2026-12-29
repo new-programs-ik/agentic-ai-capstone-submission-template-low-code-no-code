@@ -1,4 +1,4 @@
-# Agentic AI Capstone: No-Code & Low-Code Submission Template
+# Applied Agentic AI (No-Code & Low-Code) Capstone Project Submission Template
 
 **Applied Agentic AI · Arizona State University (ASU) × Thunderbird School of Global Management**
 
