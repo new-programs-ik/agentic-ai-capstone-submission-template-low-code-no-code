@@ -4,6 +4,8 @@
 
 This repository is the starting point for your capstone submission in the **No-Code program** or the **Low-Code program**. It works whether you build in **n8n**, **Langflow** or **Python**, and it covers all **5 required deliverables**. Fill it in with your own project, then submit your repository link.
 
+> In the **Pro-Code** program? Use the [Pro-Code submission template](https://github.com/new-programs-ik/Agentic-AI-Capstone-Project-Submission-Template) instead.
+
 ---
 
 ## The 5 Required Deliverables
