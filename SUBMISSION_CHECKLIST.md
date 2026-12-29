@@ -66,7 +66,7 @@ Your capstone is complete only when **all 5 deliverables** below are in place. T
 
 - [ ] 3 core capabilities working end to end, plus at least 1 extended capability.
 - [ ] Observability tool (LangWatch or Langfuse) connected, with trace screenshots in `docs/images/`.
-- [ ] **Every** baseline test input run and documented in `docs/EVALUATION.md` (Part A).
+- [ ] **Every** baseline test input run and documented in `docs/EVALUATION.md` (Part A). BYOP: use your own test set.
 - [ ] At least one evaluate → fix → re-evaluate loop documented.
 - [ ] Cost analysis (cost per user per day) and 3+ production metrics in `docs/COST_AND_OPERATIONS.md`.
 - [ ] Screenshots: workflow canvas, system in action and observability traces.
@@ -80,8 +80,10 @@ Your capstone is complete only when **all 5 deliverables** below are in place. T
 | **SalesGenie** | Sequential pipeline | Lead Qualification · Product Recommendations · Weekly Sales Insights | 11 | Architecture diagram · slide deck · 5-min demo video |
 | **PRD Genie** | Sequential pipeline | Requirement Extraction · PRD Generation · Epic/User Story Breakdown | 12 | Architecture diagram · slide deck · 5-min demo video |
 | **Mira** | Router | Project Plan Generation · Risk Assessment · Weekly Status Report | 12 | Architecture diagram |
+| **BYOP** | Your choice, justified from your inputs | 3 core + at least 1 extended, defined in your approved proposal | Your own set of 10–12, including vague and edge cases | Architecture diagram · slide deck · demo video, as agreed with your instructor |
 
 > The pattern column shows the suggested fit. You can choose another pattern if you justify it.
+> **BYOP:** your approved project proposal takes the place of a problem statement. Get your problem, user, capabilities and success metrics agreed with your instructor before you build.
 > The Capstone Project Playbook's checklist also lists a slide deck (problem, approach and outcomes) for every project, so plan to include one.
 
 ---

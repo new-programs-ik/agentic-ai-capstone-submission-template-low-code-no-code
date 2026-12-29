@@ -23,6 +23,8 @@
 
 <!-- Run EVERY input from your problem statement's baseline test dataset
      (CalendarMate 12, SalesGenie 11, PRD Genie 12, Mira 12).
+     BYOP: write your own set of 10–12 inputs, including vague and edge cases,
+     each with the keywords the output must contain.
      Check each output against the "Expected Output Must Contain" column.
      The raw results also go in evaluation/test_results.csv. -->
 
@@ -106,7 +108,7 @@ Dataset files: [`evaluation/`](../evaluation/)
 <!-- Project 1: revision-to-revision via the Critic loop.
      Project 2: before/after for at least 2 optimization levers (see COST_AND_OPERATIONS.md).
      Project 3: cycle 1 vs cycle 2.
-     BYOP: before/after iteration. -->
+     Low-Code BYOP: before/after iteration. -->
 
 | Metric | Before ([revision 0 / cycle 1]) | After ([revision 2 / cycle 2]) | What changed |
 |---|---|---|---|

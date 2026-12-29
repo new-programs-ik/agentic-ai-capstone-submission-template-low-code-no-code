@@ -2,24 +2,25 @@
   NO-CODE PROGRAM: ASSIGNMENT ANSWERS (Q1–Q4)
   Each No-Code capstone has four questions. The numbering differs by project,
   so find your project in the table below and answer the matching sections.
+  BYOP learners answer sections A, C, D and E (B is recommended), unless your instructor agrees otherwise.
   Delete the sections you don't need and these comments before submitting.
 -->
 
 # Assignment Answers: [Project Name]
 
-**Learner:** [Your name] · **Project:** [CalendarMate / SalesGenie / PRD Genie / Mira]
+**Learner:** [Your name] · **Project:** [CalendarMate / SalesGenie / PRD Genie / Mira / BYOP: name]
 
 ## Question Map
 
-| Section in this file | CalendarMate | SalesGenie | PRD Genie | Mira |
-|---|---|---|---|---|
-| A. Business case / Ideation | Q1: Business Case (15) | Q1: Ideation (15) | Q1: Ideation (15) | Q1: Ideation (15) |
-| B. Stakeholders & benefits | – | Q2: Stakeholders and Benefits (10) | – | – |
-| C. Program charter | Q3: Program Charter (25) | – | Q2: Program Charter (15) | Q3: Program Charter (25) |
-| D. Build writeup | Q2: Build CalendarMate (45) | Q3: Build SalesGenie (45) | Q3: Build PRD Genie (45) | Q2: Build Mira (45) |
-| E. Reflection & next steps | Q4: Reflection and Next Steps (15) | Q4: Reflection (10) | Q4: Reflection (5) | Q4: Reflection and Next Steps (15) |
+| Section in this file | CalendarMate | SalesGenie | PRD Genie | Mira | BYOP |
+|---|---|---|---|---|---|
+| A. Business case / Ideation | Q1: Business Case (15) | Q1: Ideation (15) | Q1: Ideation (15) | Q1: Ideation (15) | Required |
+| B. Stakeholders & benefits | – | Q2: Stakeholders and Benefits (10) | – | – | Recommended |
+| C. Program charter | Q3: Program Charter (25) | – | Q2: Program Charter (15) | Q3: Program Charter (25) | Required |
+| D. Build writeup | Q2: Build CalendarMate (45) | Q3: Build SalesGenie (45) | Q3: Build PRD Genie (45) | Q2: Build Mira (45) | Required |
+| E. Reflection & next steps | Q4: Reflection and Next Steps (15) | Q4: Reflection (10) | Q4: Reflection (5) | Q4: Reflection and Next Steps (15) | Required |
 
-Points are shown in brackets. Always check your problem statement for the exact wording.
+Points are shown in brackets. Always check your problem statement for the exact wording. BYOP: confirm the weighting with your instructor.
 
 ---
 
@@ -28,7 +29,8 @@ Points are shown in brackets. Always check your problem statement for the exact 
 <!-- CalendarMate: business benefits of Agentic AI for productivity at ServionIQ, with 3+ metrics.
      SalesGenie: 3 Agentic AI interventions in the sales funnel.
      PRD Genie: pain points in NeuronForge's PM workflow.
-     Mira: 2–3 use cases where agents increase PM/TPM productivity at Nexora. -->
+     Mira: 2–3 use cases where agents increase PM/TPM productivity at Nexora.
+     BYOP: the user, their pain points and the measurable benefit of your agentic solution. -->
 
 | # | User / pain point | Manual step today | Agentic solution | Inputs → outputs | Success metric(s) | Risk / assumption |
 |---|---|---|---|---|---|---|
@@ -99,7 +101,8 @@ Points are shown in brackets. Always check your problem statement for the exact 
      CalendarMate: trace findings, 2-week improvement plan, privacy/security, rollout for 50 PMs/TPMs, link to evaluation/fine-tuning.
      SalesGenie: trace findings, improvement plan, privacy, rollout for 20 reps.
      PRD Genie: trace findings, improvement plan, risks of AI-generated PRDs, link to evaluation skills.
-     Mira: trace findings, improvement plan, evaluation/fine-tuning link, privacy, rollout for 10 PMs/TPMs. -->
+     Mira: trace findings, improvement plan, evaluation/fine-tuning link, privacy, rollout for 10 PMs/TPMs.
+     BYOP: trace findings, improvement plan, privacy and risks, and a rollout plan for your target users. -->
 
 **What the traces showed:** [ ]
 

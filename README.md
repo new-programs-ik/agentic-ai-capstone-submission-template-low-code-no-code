@@ -28,7 +28,7 @@ This repository is the starting point for your capstone submission in the **No-C
 
 | Program | Capstone projects |
 |---|---|
-| **No-Code** | CalendarMate · SalesGenie · PRD Genie · Mira |
+| **No-Code** | CalendarMate · SalesGenie · PRD Genie · Mira · Bring Your Own Project (BYOP) |
 | **Low-Code** | 1. Multi-Agent BRD-to-Engineering System · 2. AI-Powered Hiring Intelligence System · 3. Multi-Agent Team Sentiment & Growth Feedback System · Bring Your Own Project (BYOP) |
 
 ### Which files you need

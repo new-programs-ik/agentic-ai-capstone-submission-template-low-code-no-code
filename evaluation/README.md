@@ -9,4 +9,4 @@
 | `judge_prompt.md` | **If you use LLM-as-judge:** the rubric prompt given to the judge model. |
 | `results_before.csv` / `results_after.csv` | Scores before and after your improvements. |
 
-**No-Code program:** include every input from your problem statement's baseline test dataset (CalendarMate 12, SalesGenie 11, PRD Genie 12, Mira 12).
+**No-Code program:** include every input from your problem statement's baseline test dataset (CalendarMate 12, SalesGenie 11, PRD Genie 12, Mira 12). BYOP: write your own set of 10–12 inputs, including vague and edge cases, each with the keywords the output must contain.
