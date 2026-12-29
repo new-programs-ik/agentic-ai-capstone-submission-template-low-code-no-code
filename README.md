@@ -59,7 +59,7 @@ Every learner fills in the files marked **Required**. Your project's problem sta
 
 ## Getting Started
 
-1. **Create your repository.** Click **Use this template → Create a new repository** at the top of this page, or download the code as a ZIP and push it to a new repository.
+1. **Create your repository.** On this page, click **Code → Download ZIP** and unzip it. Create a new repository in your own GitHub account, then add the unzipped files to it.
 2. **Add your build.**
    - **n8n or Langflow:** export each workflow as JSON and save it in `workflows/`.
    - **Python:** put your code in `src/`.
